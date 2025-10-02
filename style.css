@@ -1,0 +1,121 @@
+@font-face {
+    font-family: f1;
+    src: url(EVILDEAD.TTF);
+}
+
+@font-face {
+    font-family: f2;
+    src: url(DESIGNER2.otf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+   
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+    background-image: url(https://images.unsplash.com/photo-1731770758454-9d283a702306?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    justify-content: space-between;
+    
+    
+}
+
+#main>h1{
+    font-size: 200px;
+    color: rgb(131, 188, 238);
+    font-family: f2;
+    padding: 10px;
+    font-weight: 200;
+    font-style: italic;
+    
+
+}
+
+#nav1 {
+    text-align: left;
+
+}
+
+#nav2{
+    text-align: right;
+    position: absolute;
+    display: flex;
+    margin-left: 78%;
+}
+.nav a{
+    text-decoration: none;
+    font-family: f1;
+    color: #050505;
+    margin: 0px 18px;
+    font-weight: 100;
+}
+
+.nav{
+    display: flex;
+    padding: 10px;
+    /* margin: 10px; */
+    
+}
+
+#img1 {
+    height: 300px;
+    width: 200px;
+    position: absolute;
+    margin: 70px 850px;
+}
+
+
+
+#img2 {
+    width: 200px;
+    height: 250px;
+    margin: 0px 950px 50px;
+    position: absolute;
+}
+
+#img3 {
+    width: 200px;
+    height: 300px;
+    position: absolute;
+    margin: 40px 1100px;
+}
+
+#btmleft{
+    height: 25%;
+    width: 25%;
+    color: rgb(187, 206, 15);
+    padding: 15px;
+}
+
+#btmleft>p{
+    color: lightgray;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 200;
+    font-size: 18px;
+    margin-top: 12pxpx;
+}
+
+#btmleft>h1{
+    font-size: 30px;
+    font-weight: 50;
+    font-family: 'Courier New', Courier, monospace;
+    margin-top: 15px;
+}
+#btm{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 210px;
+    color: #fff;
+    padding: 5px;
+}
+
